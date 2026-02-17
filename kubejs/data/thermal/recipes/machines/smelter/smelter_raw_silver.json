@@ -1,0 +1,18 @@
+{
+  "type": "thermal:smelter",
+  "ingredient": {
+    "tag": "forge:raw_materials/silver"
+  },
+  "result": [
+    {
+      "tag": "forge:ingots/silver",
+      "chance": 1.5,
+      "locked": true
+    },
+    {
+      "item": "eidolon:lead_nugget",
+      "chance": 1.0
+    }
+  ],
+  "experience": 0.5
+}

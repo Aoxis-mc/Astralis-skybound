@@ -1,0 +1,17 @@
+// Compost colors for immersivepetroleum. You may add your own colors, change existing ones, or remove colors that aren't needed.
+bitumen, #a7a7a7
+debug, #ebffff
+gasoline_bottle, #d0cdbb
+molotov, #f4fef4
+molotov_lit, #ffedb8
+oil_can, #ffffff
+paraffin_wax, #beb5a7
+petcoke, #2d2d2d
+petcoke_dust, #cacaca
+speedboat, #a18775
+survey_result, #557fc3
+upgrade_icebreaker, #d0d0d0
+upgrade_paddles, #793c20
+upgrade_reinforced_hull, #b9b4ab
+upgrade_rudders, #e1e1e1
+upgrade_tank, #ffffff
