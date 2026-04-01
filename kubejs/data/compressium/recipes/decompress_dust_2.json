@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "compressium:dust_2"
+    }
+  ],
+  "result": {
+    "item": "exdeorum:compressed_dust",
+    "count": 9
+  }
+}

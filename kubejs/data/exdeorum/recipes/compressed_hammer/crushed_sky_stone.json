@@ -1,0 +1,11 @@
+{
+    "type":"exdeorum:compressed_hammer",
+    "ingredient":
+    [
+        {
+            "item":"exdeorum:compressed_sky_stone"
+        }
+    ],
+    "result":"exdeorum:crushed_sky_stone",
+    "result_amount":1.0
+}

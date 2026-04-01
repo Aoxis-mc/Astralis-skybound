@@ -1,0 +1,1 @@
+{"type":"exdeorum:compressed_sieve","ingredient":{"item":"exdeorum:compressed_crushed_netherrack"},"mesh":"exdeorum:iron_mesh","result":"exdeorum:basalt_pebble","result_amount":{"type":"minecraft:binomial","n":7.0,"p":0.15}}

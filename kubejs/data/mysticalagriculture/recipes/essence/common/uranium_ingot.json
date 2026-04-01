@@ -1,5 +1,5 @@
 {
-  "type": "cucumber:shaped_tag",
+  "type": "cucumber:shaped",
   "conditions": [
     {
       "type": "mysticalagriculture:crop_enabled",

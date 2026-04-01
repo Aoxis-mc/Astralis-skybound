@@ -1,6 +1,12 @@
 JEIEvents.hideItems(event => {
 
-  const hide = [
+  const global_hide = [
+    'exdeorum:mechanical_sieve',
+    'exdeorum:mechanical_hammer',
+    'exdeorum:compressed_gravel',
+  ]
+
+  const unify = [
     // electrum
     'createaddition:electrum_ingot',
     'immersiveengineering:ingot_electrum',
@@ -134,6 +140,7 @@ JEIEvents.hideItems(event => {
     'create:golden_sheet',
     'createdeco:zinc_sheet',
     'createdeco:netherite_sheet',
+    'embers:lead_plate',
     // Gears
     'industrialforegoing:iron_gear',
     'industrialforegoing:gold_gear',
@@ -151,7 +158,8 @@ JEIEvents.hideItems(event => {
     'enderio:powdered_copper'
   ]
 
-  hide.forEach(item => event.hide(item))
+  unify.forEach(item => event.hide(item))
+  global_hide.forEach(item => event.hide(item))
 
   // AE2 facades (regex obligatoire)
   event.hide(/ae2:facade/)

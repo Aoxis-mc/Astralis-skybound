@@ -1,0 +1,19 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"misc",
+    "key":
+    {
+        "#":{"tag":"forge:storage_blocks/iron"},
+        "M":{"item":"exdeorum:flint_mesh"}
+    },
+    "pattern":
+    [
+        "###",
+        "#M#",
+        "###"],
+    "result":
+    {
+        "item":"exdeorum:iron_mesh"
+    },
+    "show_notification":true
+}

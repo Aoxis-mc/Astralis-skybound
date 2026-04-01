@@ -1,0 +1,1 @@
+{"type":"exdeorum:compressed_sieve","ingredient":{"item":"compressium:soulsand_1"},"mesh":"exdeorum:diamond_mesh","result":"minecraft:nether_wart","result_amount":{"type":"minecraft:binomial","n":7.0,"p":0.085}}

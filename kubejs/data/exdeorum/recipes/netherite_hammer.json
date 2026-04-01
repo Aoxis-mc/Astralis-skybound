@@ -1,0 +1,19 @@
+{
+    "type":"minecraft:smithing_transform",
+    "addition":
+    {
+        "tag":"forge:storage_blocks/netherite"
+    },
+    "base":
+    {
+        "item":"exdeorum:diamond_hammer"
+    },
+    "result":
+    {
+        "item":"exdeorum:netherite_hammer"
+    },
+    "template":
+    {
+        "item":"minecraft:netherite_upgrade_smithing_template"
+    }
+}

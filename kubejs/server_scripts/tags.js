@@ -169,18 +169,29 @@ ServerEvents.tags('item', tag => {
 
 
 ServerEvents.tags('block', tag => {
-
-    tag.remove('forge:storage_blocks/electrum', 'createaddition:electrum_block')
-    tag.remove('forge:storage_blocks/electrum', 'immersiveengineering:storage_electrum')
-
-    tag.remove('forge:storage_blocks/lead', 'embers:lead_block')
-    tag.remove('forge:storage_blocks/lead', 'immersiveengineering:storage_lead')
-    tag.remove('forge:storage_blocks/lead', 'mekanism:block_lead')
-    tag.remove('forge:storage_blocks/lead', 'thermal:lead_block')
-
-    tag.remove('forge:storage_blocks/silver', 'eidolon:silver_block')
-    tag.remove('forge:storage_blocks/silver', 'embers:silver_block')
-    tag.remove('forge:storage_blocks/silver', 'immersiveengineering:storage_silver')
-
-    tag.remove('forge:storage_blocks/nickel', 'immersiveengineering:storage_nickel')
+    // Ores
+    tag.remove('forge:ores/lead', 'embers:lead_ore')
+    tag.remove('forge:ores/lead', 'immersiveengineering:ore_lead')
+    tag.remove('forge:ores/lead', 'mekanism:lead_ore')
+    tag.remove('forge:ores/lead', 'thermal:lead_ore')
+    tag.remove('forge:ores/silver', 'eidolon:silver_ore')
+    tag.remove('forge:ores/silver', 'embers:silver_ore')
+    tag.remove('forge:ores/silver', 'immersiveengineering:ore_silver')
+    tag.remove('forge:ores/nickel', 'immersiveengineering:ore_nickel')
+    tag.remove('forge:ores/uranium', 'immersiveengineering:ore_uranium')
+    tag.remove('forge:ores/uranium', 'bigreactors:yellorite_ore')
+    tag.remove('forge:ores/tin', 'mekanism:tin_ore')
+    
+    // Deepslate Ores
+    tag.remove('forge:ores/lead', 'embers:deepslate_lead_ore')
+    tag.remove('forge:ores/lead', 'immersiveengineering:deepslate_ore_lead')
+    tag.remove('forge:ores/lead', 'mekanism:deepslate_lead_ore')
+    tag.remove('forge:ores/lead', 'thermal:deepslate_lead_ore')
+    tag.remove('forge:ores/silver', 'eidolon:deep_silver_ore')
+    tag.remove('forge:ores/silver', 'embers:deepslate_silver_ore')
+    tag.remove('forge:ores/silver', 'immersiveengineering:deepslate_ore_silver')
+    tag.remove('forge:ores/nickel', 'immersiveengineering:deepslate_ore_nickel')
+    tag.remove('forge:ores/uranium', 'immersiveengineering:deepslate_ore_uranium')
+    tag.remove('forge:ores/uranium', 'bigreactors:deepslate_yellorite_ore')
+    tag.remove('forge:ores/tin', 'mekanism:deepslate_tin_ore')
 })

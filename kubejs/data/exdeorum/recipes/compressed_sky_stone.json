@@ -1,0 +1,18 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "key":
+    {
+        "m":{"item":"ae2:sky_stone_block"}
+    },
+    "pattern":
+    [
+        "mmm",
+        "mmm",
+        "mmm"
+    ],
+    "result":
+    {
+        "item":"exdeorum:compressed_sky_stone"
+    },
+    "show_notification":true
+}

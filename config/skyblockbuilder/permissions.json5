@@ -33,7 +33,7 @@
     "homeCooldown": 500,
     
     // Should fall damage be removed when teleporting? [default: false]
-    "noFallDamage": false,
+    "noFallDamage": true,
     
     // Should teleporting be prevented while falling? [default: false]
     "preventWhileFalling": false,

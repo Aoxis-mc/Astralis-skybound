@@ -1,0 +1,1 @@
+{"type":"exdeorum:sieve","ingredient":{"item":"exdeorum:crushed_end_stone"},"mesh":"exdeorum:iron_mesh","result":"forbidden_arcanus:ender_pearl_fragment","result_amount":{"type":"minecraft:binomial","n":2.0,"p":0.1}}

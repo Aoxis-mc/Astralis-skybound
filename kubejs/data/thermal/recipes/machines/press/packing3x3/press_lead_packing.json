@@ -2,7 +2,7 @@
   "type": "thermal:press",
   "ingredients": [
     {
-      "tag": "forge:ingots/lead",
+      "item": "eidolon:lead_ingot",
       "count": 9
     },
     {
@@ -11,7 +11,7 @@
   ],
   "result": [
     {
-      "tag": "forge:storage_blocks/lead"
+      "item": "eidolon:lead_block"
     }
   ],
   "energy": 400

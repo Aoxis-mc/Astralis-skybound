@@ -1,0 +1,21 @@
+{
+    "type":"minecraft:crafting_shaped",
+    "category":"equipment",
+    "key":
+    {
+        "m":{"item":"minecraft:iron_block"},
+        "s":{"tag":"forge:rods/wooden"},
+        "h":{"item":"exdeorum:stone_hammer"}
+    },
+    "pattern":
+    [
+        " m ",
+        " hm",
+        "s  "
+    ],
+    "result":
+    {
+        "item":"exdeorum:iron_hammer"
+    },
+    "show_notification":true
+}

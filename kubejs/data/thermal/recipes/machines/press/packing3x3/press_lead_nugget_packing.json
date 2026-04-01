@@ -2,7 +2,7 @@
   "type": "thermal:press",
   "ingredients": [
     {
-      "tag": "forge:nuggets/lead",
+      "item": "eidolon:lead_nugget",
       "count": 9
     },
     {
@@ -11,7 +11,7 @@
   ],
   "result": [
     {
-      "tag": "forge:ingots/lead"
+      "item": "eidolon:lead_ingot"
     }
   ],
   "energy": 400
