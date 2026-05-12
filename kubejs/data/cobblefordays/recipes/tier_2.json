@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"G": {
+			"item": "minecraft:netherite_upgrade_smithing_template"
+		},
+		"L": {
+			"item": "cobblefordays:tier_1"
+		},
+		"R": {
+			"item": "compressium:cobblestone_4"
+		}
+	},
+	"pattern": [
+		"RRR",
+		"LGL",
+		"RRR"
+	],
+	"result": {
+		"item": "cobblefordays:tier_2"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"E": {
+			"item": "create:encased_chain_drive"
+		},
+		"P": {
+			"item": "minecraft:piston"
+		}
+	},
+	"pattern": [
+		"EPE"
+	],
+	"result": {
+		"item": "create:mechanical_piston"
+	},
+	"show_notification": true
+}

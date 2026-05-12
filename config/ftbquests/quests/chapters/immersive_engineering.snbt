@@ -1,0 +1,12 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "immersive_engineering"
+	group: "3DB15D05010520D4"
+	icon: "immersiveengineering:arc_furnace"
+	id: "53CEEBCB831276AA"
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+	title: "Immersive Engineering"
+}

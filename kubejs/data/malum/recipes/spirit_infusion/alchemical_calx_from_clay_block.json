@@ -1,0 +1,26 @@
+{
+    "type": "malum:spirit_focusing",
+    "durabilityCost": 0,
+    "input": {
+        "item": "minecraft:clay"
+    },
+    "output": {
+        "count": 4,
+        "item": "malum:alchemical_calx"
+    },
+    "spirits": [
+        {
+            "type": "arcane",
+            "count": 8
+        },
+        {
+            "type": "earthen",
+            "count": 8
+        },
+        {
+            "type": "aqueous",
+            "count": 8
+        }
+    ],
+    "time": 750
+}

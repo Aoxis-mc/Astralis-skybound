@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"A": {
+			"item": "create:cogwheel"
+		},
+		"B": {
+			"item": "create:shaft"
+		}
+	},
+	"pattern": [
+		" A ",
+		"ABA",
+		" A "
+	],
+	"result": {
+		"item": "create:large_cogwheel"
+	},
+	"show_notification": true
+}

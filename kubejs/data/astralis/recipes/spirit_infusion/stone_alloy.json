@@ -1,0 +1,51 @@
+{
+    "type": "malum:spirit_infusion",
+    "extra_items": [
+        {
+            "count": 2,
+            "tag": "forge:stone"
+        },
+        {
+            "count": 3,
+            "item": "malum:arcane_charcoal"
+        }
+    ],
+    "input": {
+        "count": 1,
+        "item": "malum:alchemical_calx"
+    },
+    "output": {
+        "item": "astralis:arcane_alloy",
+        "count": 2
+    },
+    "spirits": [
+        {
+            "type": "wicked",
+            "count": 2
+        },
+        {
+            "type": "earthen",
+            "count": 2
+        },
+        {
+            "type": "arcane",
+            "count": 2
+        },
+        {
+            "type": "eldritch",
+            "count": 2
+        },
+        {
+            "type": "aerial",
+            "count": 2
+        },
+        {
+            "type": "aqueous",
+            "count": 2
+        },
+        {
+            "type": "infernal",
+            "count": 2
+        }
+    ]
+}

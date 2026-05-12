@@ -155,7 +155,12 @@ JEIEvents.hideItems(event => {
     'createdeco:netherite_nugget',
     'immersiveengineering:nugget_copper',
     'pneumaticcraft:copper_nugget',
-    'enderio:powdered_copper'
+    'enderio:powdered_copper',
+    'immersiveengineering:dust_iron',
+    'mekanism:dust_iron',
+    'mekanism:dust_gold',
+    'mekanism:dust_diamond',
+    'mekanism:dust_netherite',
   ]
 
   unify.forEach(item => event.hide(item))

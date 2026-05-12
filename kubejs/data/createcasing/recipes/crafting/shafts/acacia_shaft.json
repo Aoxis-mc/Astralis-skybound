@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"BBB",
+		"BAB",
+		"BBB"
+	],
+	"key": {
+		"A": {
+			"item": "minecraft:stripped_acacia_log"
+		},
+		"B": {
+			"item": "create:shaft"
+		}
+	},
+	"result": {
+		"item": "createcasing:acacia_shaft",
+		"count": 8
+	}
+}

@@ -1,0 +1,46 @@
+{
+    "type": "createsifter:sifting",
+    "ingredients": [
+        {
+            "item": "malum:block_of_arcane_charcoal"
+        },
+        {
+            "item": "createsifter:advanced_brass_mesh"
+        }
+    ],
+    "processingTime": 500,
+    "results": [
+        {
+            "chance": 0.05,
+            "item": "malum:sacred_spirit"
+        },
+        {
+            "chance": 0.5,
+            "item": "malum:wicked_spirit"
+        },
+        {
+            "chance": 0.65,
+            "item": "malum:arcane_spirit"
+        },
+        {
+            "chance": 0.4,
+            "item": "malum:eldritch_spirit"
+        },
+        {
+            "chance": 0.5,
+            "item": "malum:aerial_spirit"
+        },
+        {
+            "chance": 0.5,
+            "item": "malum:aqueous_spirit"
+        },
+        {
+            "chance": 0.5,
+            "item": "malum:earthen_spirit"
+        },
+        {
+            "chance": 0.35,
+            "item": "malum:infernal_spirit"
+        }
+    ]
+}

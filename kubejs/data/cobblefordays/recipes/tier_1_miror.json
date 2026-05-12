@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "G": {
+            "item": "minecraft:glass"
+        },
+        "L": {
+            "item": "exdeorum:porcelain_lava_bucket"
+        },
+        "R": {
+            "tag": "minecraft:logs"
+        },
+        "W": {
+            "item": "exdeorum:porcelain_water_bucket"
+        }
+    },
+    "pattern": [
+        "RRR",
+        "WGL",
+        "RRR"
+    ],
+    "result": {
+        "item": "cobblefordays:tier_1"
+    }
+}

@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"C": {
+			"item": "create:cogwheel"
+		},
+		"I": {
+			"item": "minecraft:polished_andesite"
+		},
+		"S": {
+			"item": "create:andesite_casing"
+		},
+		"H": {
+			"item": "minecraft:hopper"
+		}
+	},
+	"pattern": [
+		" H ",
+		"CSC",
+		"III"
+	],
+	"result": {
+		"item": "create:millstone"
+	},
+	"show_notification": true
+}

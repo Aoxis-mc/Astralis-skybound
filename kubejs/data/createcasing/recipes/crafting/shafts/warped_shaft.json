@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"BBB",
+		"BAB",
+		"BBB"
+	],
+	"key": {
+		"A": {
+			"item": "minecraft:stripped_warped_stem"
+		},
+		"B": {
+			"item": "create:shaft"
+		}
+	},
+	"result": {
+		"item": "createcasing:warped_shaft",
+		"count": 8
+	}
+}

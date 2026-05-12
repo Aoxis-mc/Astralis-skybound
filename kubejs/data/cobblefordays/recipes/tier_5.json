@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"G": {
+			"item": "minecraft:netherite_upgrade_smithing_template"
+		},
+		"L": {
+			"item": "cobblefordays:tier_4"
+		},
+		"R": {
+			"item": "botania:mana_diamond_block"
+		}
+	},
+	"pattern": [
+		"RRR",
+		"LGL",
+		"RRR"
+	],
+	"result": {
+		"item": "cobblefordays:tier_5"
+	}
+}

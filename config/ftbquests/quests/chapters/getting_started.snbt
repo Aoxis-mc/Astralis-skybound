@@ -1,0 +1,1116 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "getting_started"
+	group: ""
+	icon: "botania:yellow_floating_flower"
+	id: "00F27F34BC04EE24"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1139583ADD977AD3"]
+			description: ["Collect 1 stack of log"]
+			hide_until_deps_complete: true
+			id: "7AE3DE13D7401F9D"
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				count: 64L
+				id: "127F59BADCB70F6F"
+				item: { Count: 64, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7AE3DE13D7401F9D"
+				"46B07FBA884465B9"
+			]
+			id: "78F95E70FF5F55AA"
+			tasks: [{
+				id: "144826BA8B7394EB"
+				item: {
+					Count: 1
+					id: "exdeorum:wooden_hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7AE3DE13D7401F9D"]
+			id: "7319B67D7152999A"
+			tasks: [{
+				id: "5EC01705332F8FE4"
+				item: "exdeorum:oak_barrel"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7AE3DE13D7401F9D"]
+			description: [
+				"Craft Crook and break leaves to get silk worm."
+				"Use worm on leaves and break it with crook to get string"
+			]
+			id: "22B4D2D9C14B7ACD"
+			tasks: [
+				{
+					id: "452E15A54BA16B76"
+					item: {
+						Count: 1
+						id: "exdeorum:crook"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "76E44577BE881122"
+					item: "exdeorum:silk_worm"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7AE3DE13D7401F9D"]
+			id: "4DC04DA669C49ED3"
+			tasks: [{
+				id: "02FACD2F6E4C7403"
+				item: "exdeorum:oak_sieve"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22B4D2D9C14B7ACD"]
+			id: "213CBB9DF5D5E7C2"
+			tasks: [{
+				count: 9L
+				id: "22A4D8F7626B8B27"
+				item: { Count: 9, id: "minecraft:string" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"213CBB9DF5D5E7C2"
+				"4DC04DA669C49ED3"
+				"3298EAED1CCAFB7F"
+			]
+			icon: "exdeorum:string_mesh"
+			id: "4A9B9E5AC08E7FC1"
+			tasks: [
+				{
+					id: "27E9CCCAE41CE286"
+					item: "exdeorum:stone_pebble"
+					type: "item"
+				}
+				{
+					id: "5483D8F69C972004"
+					item: "exdeorum:string_mesh"
+					type: "item"
+				}
+			]
+			title: "String Mesh"
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["739A4EDC625027AA"]
+			icon: "exdeorum:flint_mesh"
+			id: "02B8BE4E24489153"
+			tasks: [
+				{
+					id: "2B45A5AFB7850E7A"
+					item: "minecraft:flint"
+					type: "item"
+				}
+				{
+					id: "774A72ABB9376D61"
+					item: "exdeorum:deepslate_pebble"
+					type: "item"
+				}
+				{
+					id: "39F7402F40DB4A18"
+					item: "actuallyadditions:tiny_coal"
+					type: "item"
+				}
+				{
+					id: "373818F8512FFD0B"
+					item: "exdeorum:iron_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "6BD3247A97A10C8A"
+					item: "exdeorum:copper_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "62CF0B2D4603EBE0"
+					item: "minecraft:cactus"
+					type: "item"
+				}
+				{
+					id: "3DAD003F6640427C"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "04810D670545F3E3"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					id: "5B11042AD6FB4B8A"
+					item: "exdeorum:flint_mesh"
+					type: "item"
+				}
+			]
+			title: "Flint Mesh"
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["02B8BE4E24489153"]
+			icon: "exdeorum:iron_mesh"
+			id: "13E257844E53479C"
+			tasks: [
+				{
+					id: "05D533135DD7E02C"
+					item: "exdeorum:lead_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "032AD556376B0E2E"
+					item: "exdeorum:osmium_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "728878F3245CFEBF"
+					item: "exdeorum:silver_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "3223FBD3EC1819B7"
+					item: "exdeorum:zinc_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "119512D28A598F78"
+					item: "exdeorum:aluminum_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "06405A6B2243B7F3"
+					item: "exdeorum:nickel_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "5194296FAC88BF88"
+					item: "exdeorum:tin_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "6C99A73DEEF85CC3"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "0326D0D2DEFAA9C4"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "7B2CF12431B884C7"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "58CE8B02BDF41427"
+					item: "exdeorum:iron_mesh"
+					type: "item"
+				}
+			]
+			title: "Iron Mesh"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3CFD862CBF0A0004"]
+			icon: "exdeorum:golden_mesh"
+			id: "1E8A3405E01007EB"
+			tasks: [
+				{
+					id: "79A35AB20B30DE5A"
+					item: "exdeorum:gold_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "56DD3BE8C8FA775C"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "6025245A9FC68416"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "04B98BD484D4DDC7"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "6684D10758F98615"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "311BBC456BCB9D26"
+					item: "exdeorum:uranium_ore_chunk"
+					type: "item"
+				}
+				{
+					id: "66895454A708333D"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					id: "202C7E649C7F7345"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+				{
+					id: "49FE773BFC0B3977"
+					item: "exdeorum:golden_mesh"
+					type: "item"
+				}
+			]
+			title: "Golden Mesh"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1E8A3405E01007EB"]
+			id: "778573275237C148"
+			tasks: [{
+				id: "5EF50BF68ED51D05"
+				item: "exdeorum:diamond_mesh"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["778573275237C148"]
+			id: "00A26B52FA43AA16"
+			tasks: [{
+				id: "003F495A4506E3BF"
+				item: "exdeorum:netherite_mesh"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["78F95E70FF5F55AA"]
+			id: "0A55C7CB76056AFD"
+			tasks: [{
+				id: "20025732AB492C17"
+				item: "exdeorum:wood_chippings"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7319B67D7152999A"]
+			description: [
+				"Dirt is crafted by sappling for example in barrel."
+				"You can also use wood chippings to make dirt easier"
+			]
+			id: "3298EAED1CCAFB7F"
+			tasks: [{
+				id: "7780EF5D38A4052C"
+				item: "minecraft:dirt"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4A9B9E5AC08E7FC1"]
+			id: "46B07FBA884465B9"
+			tasks: [{
+				count: 64L
+				id: "5E08D47731D47D66"
+				item: { Count: 64, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["78F95E70FF5F55AA"]
+			id: "739A4EDC625027AA"
+			tasks: [
+				{
+					id: "41EBE4625EF8AC67"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					id: "544A31AEDBAF7EB7"
+					item: "minecraft:smooth_sandstone"
+					type: "item"
+				}
+				{
+					id: "373E762B1BF1536F"
+					item: "exdeorum:dust"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["13E257844E53479C"]
+			id: "3CFD862CBF0A0004"
+			tasks: [{
+				id: "163B6E83EECD979F"
+				item: "exdeorum:crushed_deepslate"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"78F95E70FF5F55AA"
+				"5FEEB72C84EA7D2D"
+			]
+			description: ["Compressed blocks multiplies the winnings by 7 on compressed sieve, but the luck remains the same"]
+			id: "20A293F304D81607"
+			tasks: [
+				{
+					id: "33CC3E17310A8149"
+					item: {
+						Count: 1
+						id: "exdeorum:compressed_wooden_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6171D7951B906B58"
+					item: "exdeorum:compressed_gravel"
+					type: "item"
+				}
+				{
+					id: "21E5B5805CE18E1D"
+					item: "compressium:sand_1"
+					type: "item"
+				}
+				{
+					id: "5676BEE9052936BF"
+					item: "exdeorum:compressed_dust"
+					type: "item"
+				}
+				{
+					id: "58C0F0CD27511480"
+					item: "exdeorum:compressed_crushed_deepslate"
+					type: "item"
+				}
+				{
+					id: "5EBE4308A2136AB1"
+					item: "exdeorum:compressed_crushed_blackstone"
+					type: "item"
+				}
+				{
+					id: "72E9257FC856DC0B"
+					item: "exdeorum:compressed_crushed_netherrack"
+					type: "item"
+				}
+				{
+					id: "730506B9FAB4A81F"
+					item: "exdeorum:compressed_soul_sand"
+					type: "item"
+				}
+				{
+					id: "29AA8686FEE742F2"
+					item: "exdeorum:compressed_crushed_end_stone"
+					type: "item"
+				}
+				{
+					id: "1B5B60A662C7D2CC"
+					item: "exdeorum:compressed_crushed_sky_stone"
+					type: "item"
+				}
+				{
+					id: "7DEC6D59FA975C74"
+					item: "compressium:dirt_1"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["739A4EDC625027AA"]
+			id: "13A85CEBDEF59586"
+			tasks: [{
+				id: "0234FADE45BC0BCC"
+				item: "exdeorum:oak_crucible"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["46B07FBA884465B9"]
+			id: "73A8E6761AD73459"
+			tasks: [{
+				id: "2541D63996DA2A37"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["13A85CEBDEF59586"]
+			id: "4A05A75B7BCF42CF"
+			tasks: [{
+				id: "6E6AC44BD3099F45"
+				item: "minecraft:clay"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"13A85CEBDEF59586"
+				"0112C71E501E1FD6"
+			]
+			id: "0E8CB0BFA33234B2"
+			tasks: [{
+				id: "24E88604F9C1B72D"
+				item: "exdeorum:porcelain_water_bucket"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4A05A75B7BCF42CF"]
+			id: "0112C71E501E1FD6"
+			tasks: [{
+				id: "4344F5FF4454128D"
+				item: "exdeorum:porcelain_clay_ball"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0112C71E501E1FD6"]
+			id: "60E696B954FDA383"
+			tasks: [{
+				id: "4460160B0F48DD97"
+				item: "exdeorum:porcelain_crucible"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60E696B954FDA383"]
+			id: "3B2AF6A90D12DA26"
+			tasks: [{
+				id: "4826A7EACCD8B508"
+				item: "exdeorum:porcelain_lava_bucket"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60E696B954FDA383"]
+			description: ["mettre toutes les heat source ici"]
+			icon: "mna:greater_mote_fire"
+			id: "126E3DA9EAEE48EB"
+			tasks: [{
+				id: "4A2831B52F228FC5"
+				title: "Heat Source"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["13E257844E53479C"]
+			id: "18F1769EC4992111"
+			tasks: [
+				{
+					id: "5129B356E16A4E19"
+					item: "exdeorum:mycelium_spores"
+					type: "item"
+				}
+				{
+					id: "4F1B2C10D6611D22"
+					item: "exdeorum:grass_seeds"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["18F1769EC4992111"]
+			id: "081ABA2FAC863CEA"
+			tasks: [{
+				id: "691E3DDDDEF3F254"
+				item: "exdeorum:porcelain_witch_water_bucket"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["081ABA2FAC863CEA"]
+			id: "238DCA731D10F0F3"
+			tasks: [{
+				id: "0F9F5340B4149A63"
+				item: "minecraft:soul_sand"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"238DCA731D10F0F3"
+				"778573275237C148"
+			]
+			id: "599B50D0DA74B570"
+			tasks: [{
+				id: "19AF9D4FCAE4AC46"
+				item: "malum:processed_soulstone"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["599B50D0DA74B570"]
+			id: "553C64C451F1ABC6"
+			tasks: [{
+				id: "15F8C00CB8743DFF"
+				item: {
+					Count: 1
+					id: "malum:crude_scythe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["553C64C451F1ABC6"]
+			description: [
+				"To get spirits, you must kill mobs. "
+				"Therefore, here's what the mobs drop :"
+				""
+				"- Zombie : Earthen + Arcane"
+				"- Skeleton : Wicked + Arcane"
+				"- Spider : Wicked + Aerial"
+				"- Creeper : Inferium + Wicked + Arcane"
+				"- Enderman : Eldritch + Arcane"
+				"- Drowned : Aqueous + Wicked"
+				"- Witch : Wicked + Arcane"
+				""
+				"Later, you can farm all spirits with create."
+			]
+			id: "62622926FD162DEC"
+			tasks: [
+				{
+					id: "416CE54A1D820730"
+					item: "malum:wicked_spirit"
+					type: "item"
+				}
+				{
+					id: "7D1A15298212FBA2"
+					item: "malum:arcane_spirit"
+					type: "item"
+				}
+				{
+					id: "361CED7EC1B37E94"
+					item: "malum:eldritch_spirit"
+					type: "item"
+				}
+				{
+					id: "04207A0029CC29FE"
+					item: "malum:aerial_spirit"
+					type: "item"
+				}
+				{
+					id: "4DF5DA3242F8159D"
+					item: "malum:aqueous_spirit"
+					type: "item"
+				}
+				{
+					id: "10841B007AD63915"
+					item: "malum:earthen_spirit"
+					type: "item"
+				}
+				{
+					id: "2C58B0094FCC73CC"
+					item: "malum:infernal_spirit"
+					type: "item"
+				}
+			]
+			title: "Spirits"
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"62622926FD162DEC"
+				"53ABEC2F9F9F1944"
+			]
+			icon: "malum:spirit_altar"
+			id: "781A4BA8EAC2D389"
+			size: 1.5d
+			tasks: [
+				{
+					id: "48BB0D47073F7FD6"
+					item: "malum:spirit_altar"
+					type: "item"
+				}
+				{
+					id: "241B261AB085BA60"
+					item: "malum:runewood_item_pedestal"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["18F1769EC4992111"]
+			id: "5C54A492441A5B6A"
+			tasks: [{
+				id: "619A87993CA615F5"
+				item: "minecraft:moss_block"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5C54A492441A5B6A"]
+			id: "784D61C2FBDFC9CB"
+			tasks: [{
+				id: "4157BA7DAAA9A404"
+				item: "malum:runewood_sapling"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["784D61C2FBDFC9CB"]
+			id: "53ABEC2F9F9F1944"
+			tasks: [{
+				id: "6C62A08C9BD991B6"
+				item: "malum:runewood_log"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["599B50D0DA74B570"]
+			description: [
+				"You have two ways to craft ash :"
+				""
+				"- drop log into fire (recommanded)"
+				"- set fire to logs"
+			]
+			id: "202D8E525C353240"
+			tasks: [{
+				id: "487427E0EBDEEFE4"
+				item: "malum:blighted_gunk"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["781A4BA8EAC2D389"]
+			id: "607BB483BED02E15"
+			tasks: [{
+				id: "225E1E43EF4B7D79"
+				item: "malum:arcane_charcoal"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["781A4BA8EAC2D389"]
+			icon: "malum:soulwood_totem_base"
+			id: "602F005D081D3865"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4837FCDDD6B6275A"
+					item: "malum:runewood_totem_base"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "75E49A8C776C2A1B"
+					item: { Count: 5, id: "malum:runewood_log" }
+					type: "item"
+				}
+				{
+					id: "02EE811CCAF68CFA"
+					item: "malum:arcane_spirit"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["781A4BA8EAC2D389"]
+			id: "5D5C763460F60DE9"
+			tasks: [{
+				id: "6961039D5B4CC2F6"
+				item: "malum:hex_ash"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["781A4BA8EAC2D389"]
+			id: "4CEBEC6725AABC14"
+			tasks: [{
+				id: "6684C935577D8198"
+				item: "malum:soul_stained_steel_ingot"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"4CEBEC6725AABC14"
+				"5D5C763460F60DE9"
+			]
+			id: "471D13638FB8E706"
+			tasks: [{
+				id: "0EAE3BFA35DAEF10"
+				item: {
+					Count: 1
+					id: "malum:soul_stained_steel_scythe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["471D13638FB8E706"]
+			id: "760D32704FB11B6E"
+			tasks: [
+				{
+					id: "62529C64E2DB71F3"
+					item: "malum:rotting_essence"
+					type: "item"
+				}
+				{
+					id: "14B2B3C9EED4BFFC"
+					item: "malum:grim_talc"
+					type: "item"
+				}
+				{
+					id: "6ACFB9BAC7B3FF8E"
+					item: "malum:astral_weave"
+					type: "item"
+				}
+				{
+					id: "246A81FF5378E0F0"
+					item: "malum:warp_flux"
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5D5C763460F60DE9"]
+			id: "05D88A5329127302"
+			size: 1.5d
+			tasks: [{
+				id: "2EC63ED1121CAD49"
+				item: "malum:spirit_crucible"
+				type: "item"
+			}]
+			x: 6.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["05D88A5329127302"]
+			id: "462C22845EAA6AA2"
+			tasks: [{
+				id: "7D0E7E5B4D738727"
+				item: "malum:alchemical_calx"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["462C22845EAA6AA2"]
+			id: "25C0A5AD52F65081"
+			tasks: [{
+				id: "4435F56ECCAA4402"
+				item: "tconstruct:grout"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7AE3DE13D7401F9D"]
+			id: "2B9A33EC60D0C101"
+			tasks: [
+				{
+					id: "7BAF7BF1E4837BC3"
+					item: "tconstruct:crafting_station"
+					type: "item"
+				}
+				{
+					id: "3D171CD32B1EF068"
+					item: "tconstruct:part_builder"
+					type: "item"
+				}
+				{
+					id: "11168C298C1DAEBC"
+					item: "tconstruct:part_chest"
+					type: "item"
+				}
+				{
+					id: "68A619ED49433852"
+					item: "tconstruct:tinker_station"
+					type: "item"
+				}
+				{
+					id: "7821B4AF15FD9192"
+					item: "tconstruct:pattern"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["25C0A5AD52F65081"]
+			id: "3736946B140036CE"
+			tasks: [
+				{
+					id: "380458C66369D9FF"
+					item: "tconstruct:seared_heater"
+					type: "item"
+				}
+				{
+					id: "084816225649FC54"
+					item: "tconstruct:seared_melter"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3736946B140036CE"]
+			id: "292DD8A951456867"
+			tasks: [
+				{
+					id: "7B0EB374AC3D4E93"
+					item: "tconstruct:seared_drain"
+					type: "item"
+				}
+				{
+					id: "24EB49305018C138"
+					item: "tconstruct:seared_fuel_tank"
+					type: "item"
+				}
+				{
+					id: "43B63A9DF6FBF2DB"
+					item: "tconstruct:seared_chute"
+					type: "item"
+				}
+				{
+					id: "6770EEDAF8BB218A"
+					item: "tconstruct:seared_faucet"
+					type: "item"
+				}
+				{
+					id: "323D59014202462E"
+					item: "tconstruct:seared_basin"
+					type: "item"
+				}
+				{
+					id: "46DF7C16D1057D07"
+					item: "tconstruct:seared_table"
+					type: "item"
+				}
+				{
+					id: "5BDE5E7AB5AD6AD4"
+					item: "tconstruct:seared_bricks"
+					type: "item"
+				}
+				{
+					id: "3234412FD759FCD2"
+					item: "tconstruct:smeltery_controller"
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2B9A33EC60D0C101"]
+			id: "6CC0FE48E5E42F79"
+			tasks: [{
+				id: "5B0185778BD8CBA4"
+				item: "tconstruct:tinkers_anvil"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"781A4BA8EAC2D389"
+				"602F005D081D3865"
+			]
+			id: "34927D2CF9A5C622"
+			rewards: [{
+				id: "215F08D822DFFEEE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Changer par l'item d'entré de créate, item à créer"
+			tasks: [{
+				id: "144684858E1D6936"
+				item: "astralis:arcane_alloy"
+				type: "item"
+			}]
+			title: "Unlock : Chapter 1"
+			x: 12.0d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"0E8CB0BFA33234B2"
+				"3B2AF6A90D12DA26"
+			]
+			id: "3F020A90CC7EC61B"
+			tasks: [{
+				id: "655FB8AEBC3951FF"
+				item: "cobblefordays:tier_1"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3F020A90CC7EC61B"]
+			id: "1A89A37C42C0B698"
+			tasks: [{
+				id: "2BFC56B0FCBF978D"
+				item: "cobblefordays:tier_2"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1A89A37C42C0B698"]
+			id: "6FBC7EDBA629CC11"
+			tasks: [{
+				id: "19BE1D7264307186"
+				item: "cobblefordays:tier_3"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6FBC7EDBA629CC11"]
+			id: "115F8FD49E3F021C"
+			tasks: [{
+				id: "5289AA94F9806D12"
+				item: "cobblefordays:tier_4"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["115F8FD49E3F021C"]
+			id: "353E5C12E33B0002"
+			tasks: [{
+				id: "4F8AD5BA2463B0D1"
+				item: "cobblefordays:tier_5"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["02B8BE4E24489153"]
+			id: "5FEEB72C84EA7D2D"
+			tasks: [{
+				id: "11EDE00F0D889FBD"
+				item: "exdeorum:oak_compressed_sieve"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+	]
+	subtitle: ["How to start a skyblock"]
+	title: "Getting Started"
+}

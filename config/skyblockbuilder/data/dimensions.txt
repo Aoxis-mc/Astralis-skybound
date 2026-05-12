@@ -1,8 +1,8 @@
 minecraft:overworld
-minecraft:the_nether
-mythicbotany:alfheim
 compactmachines:compact_world
-javd:void
-minecraft:the_end
 bloodmagic:dungeon
+javd:void
+minecraft:the_nether
+minecraft:the_end
+mythicbotany:alfheim
 ae2:spatial_storage

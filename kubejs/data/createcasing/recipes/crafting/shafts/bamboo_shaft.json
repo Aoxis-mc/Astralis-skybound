@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"BBB",
+		"BAB",
+		"BBB"
+	],
+	"key": {
+		"A": {
+			"item": "minecraft:stripped_bamboo_block"
+		},
+		"B": {
+			"item": "create:shaft"
+		}
+	},
+	"result": {
+		"item": "createcasing:bamboo_shaft",
+		"count": 8
+	}
+}

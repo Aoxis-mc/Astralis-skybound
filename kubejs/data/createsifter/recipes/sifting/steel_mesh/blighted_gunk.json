@@ -1,0 +1,22 @@
+{
+    "type": "createsifter:sifting",
+    "ingredients": [
+        {
+            "item": "malum:mass_of_blighted_gunk"
+        },
+        {
+            "item": "createsifter:advanced_brass_mesh"
+        }
+    ],
+    "processingTime": 500,
+    "results": [
+        {
+            "chance": 0.18,
+            "item": "malum:processed_soulstone"
+        },
+        {
+            "chance": 0.1,
+            "item": "malum:arcane_charcoal"
+        }
+    ]
+}

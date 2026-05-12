@@ -13,6 +13,28 @@ ServerEvents.recipes(recipes => {
 
     const data = {
 
+        create: [
+            { id: 'create:crafting/kinetics/large_cogwheel_from_little'},
+            { id: 'create:deploying/cogwheel'},
+            { id: 'create:deploying/large_cogwheel'},
+            { id: 'create:crafting/kinetics/encased_chain_drive_from_zinc'},
+        ],
+
+        create_sifter: [
+            { id: 'createsifter:sifting/dirt_string_mesh_waterlogged'},
+            { id: 'createsifter:sifting/gravel_advanced_brass_mesh'},
+            { id: 'createsifter:sifting/gravel_andesite_mesh'},
+            { id: 'createsifter:sifting/gravel_brass_mesh'},
+            { id: 'createsifter:sifting/gravel_zinc_mesh'},
+            { id: 'createsifter:sifting/sand_andesite_mesh'},
+            { id: 'createsifter:sifting/sand_brass_mesh'},
+            { id: 'createsifter:sifting/sand_string_mesh'},
+            { id: 'createsifter:sifting/sand_zinc_mesh'},
+            { id: 'createsifter:sifting/soul_sand_advanced_brass_mesh'},
+            { id: 'createsifter:soul_sand_brass_mesh'},
+        ],
+
+
         exdeorum: [
             { id: 'exdeorum:mechanical_sieve'},
             { id: 'exdeorum:mechanical_hammer'},
@@ -813,6 +835,12 @@ ServerEvents.recipes(recipes => {
 
         ],
 
+        malum: [
+            { id: 'malum:soulwood_planks'},
+            { id: 'malum:spirit_transmutation/soulwood/growth'},
+            { id: 'malum:arcane_charcoal_from_runewood'},
+        ],
+
         quark: [
             { id: 'quark:building/crafting/sturdy_stone'},
             { id: 'quark:building/crafting/furnaces/cobblestone_furnace'},
@@ -1150,6 +1178,9 @@ ServerEvents.recipes(recipes => {
             { id: 'createdeco:netherite_nugget_from_netherite_ingot'},
             { id: 'tconstruct:common/materials/netherite_nugget_from_ingot'},
             { id: 'tconstruct:common/materials/netherite_ingot_from_nuggets'},
+            { id: 'immersiveengineering:crafting/hammercrushing_iron'},
+            { id: 'immersiveengineering:crafting/raw_hammercrushing_iron'},
+            { id: 'thermal:earth_charge/diamond_dust_from_diamond'},
             // TConstruct Alloying
             { id: /tconstruct:smeltery\/alloys\/.*/ },
         ],

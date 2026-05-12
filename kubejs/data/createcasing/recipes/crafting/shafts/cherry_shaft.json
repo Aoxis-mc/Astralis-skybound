@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"BBB",
+		"BAB",
+		"BBB"
+	],
+	"key": {
+		"A": {
+			"item": "minecraft:stripped_cherry_log"
+		},
+		"B": {
+			"item": "create:shaft"
+		}
+	},
+	"result": {
+		"item": "createcasing:cherry_shaft",
+		"count": 8
+	}
+}

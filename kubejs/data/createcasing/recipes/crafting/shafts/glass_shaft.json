@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"BBB",
+		"BAB",
+		"BBB"
+	],
+	"key": {
+		"A": {
+			"item": "minecraft:glass"
+		},
+		"B": {
+			"item": "create:shaft"
+		}
+	},
+	"result": {
+		"item": "createcasing:glass_shaft",
+		"count": 8
+	}
+}

@@ -1,0 +1,12 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "3DB15D05010520D4"
+	icon: "create:large_water_wheel"
+	id: "5C6DBCEC89132BA0"
+	order_index: 0
+	quest_links: [ ]
+	quests: [ ]
+	title: "Create"
+}

@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "minecraft:rotten_flesh"
+        },
+        {
+            "item": "supplementaries:ash"
+        },
+        {
+            "item": "supplementaries:ash"
+        },
+        {
+            "item": "supplementaries:ash"
+        },
+        {
+            "item": "malum:processed_soulstone"
+        }
+    ],
+    "result": {
+        "item": "malum:blighted_gunk"
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "type": "malum:spirit_infusion",
+    "extra_items": [
+        {
+            "count": 4,
+            "item": "minecraft:gravel"
+        },
+        {
+            "count": 4,
+            "item": "minecraft:sand"
+        }
+    ],
+    "input": {
+        "count": 2,
+        "item": "malum:block_of_alchemical_calx"
+    },
+    "output": {
+        "count": 4,
+        "item": "tconstruct:grout"
+    },
+    "spirits": [
+        {
+            "type": "wicked",
+            "count": 6
+        },
+        {
+            "type": "earthen",
+            "count": 3
+        },
+        {
+            "type": "arcane",
+            "count": 10
+        }
+    ]
+}

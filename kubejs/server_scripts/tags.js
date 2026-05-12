@@ -72,6 +72,12 @@ ServerEvents.tags('item', tag => {
     tag.remove('forge:dusts/bronze', 'mekanism:dust_bronze')
     tag.remove('forge:dusts/tin', 'mekanism:dust_tin')
     tag.remove('forge:dusts/copper', 'enderio:powdered_copper')
+    tag.remove('forge:dusts/copper', 'mekanism:dust_copper')
+    tag.remove('forge:dusts/iron', 'immersiveengineering:dust_iron')
+    tag.remove('forge:dusts/iron', 'mekanism:dust_iron')
+    tag.remove('forge:dusts/gold', 'mekanism:dust_gold')
+    tag.remove('forge:dusts/diamond', 'mekanism:dust_diamond')
+    tag.remove('forge:dusts/netherite', 'mekanism:dust_netherite')
     
     // Gears
     tag.remove('forge:gears/wooden', 'hammerlib:gears/wooden')

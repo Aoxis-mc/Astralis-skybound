@@ -181,6 +181,10 @@
   "telepastries": {
     "bites": true
   },
+  "compactcrafting": {
+    "field_proxy": true,
+    "field_projector": true
+  },
   "balm": {
     "jade": true
   },

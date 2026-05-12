@@ -51,7 +51,11 @@ ServerEvents.recipes( unify => {
     ["#forge:dusts/steel", 'immersiveengineering:dust_steel', 'mekanism:dust_steel'].forEach(i => {replaceIO(i, 'mekanism:dust_steel')});
     ["#forge:dusts/bronze", 'mekanism:dust_bronze', 'thermal:bronze_dust'].forEach(i => {replaceIO(i, 'thermal:bronze_dust')});
     ["#forge:dusts/tin", 'mekanism:dust_tin', 'thermal:tin_dust'].forEach(i => {replaceIO(i, 'thermal:tin_dust')});
-    ["#forge:dusts/copper", 'enderio:powdered_copper', 'thermal:copper_dust'].forEach(i => {replaceIO(i, 'thermal:copper_dust')});
+    ["#forge:dusts/copper", 'enderio:powdered_copper', 'mekanism:dust_copper', 'thermal:copper_dust'].forEach(i => {replaceIO(i, 'thermal:copper_dust')});
+    ["#forge:dusts/iron", 'immersiveengineering:dust_iron', 'mekanism:dust_iron', 'thermal:iron_dust'].forEach(i => {replaceIO(i, 'thermal:iron_dust')});
+    ["#forge:dusts/gold", 'mekanism:dust_gold', 'thermal:gold_dust'].forEach(i => {replaceIO(i, 'thermal:gold_dust')});
+    ["#forge:dusts/diamond", 'mekanism:dust_diamond', 'thermal:diamond_dust'].forEach(i => {replaceIO(i, 'thermal:diamond_dust')});
+    ["#forge:dusts/netherite", 'mekanism:dust_netherite', 'thermal:netherite_dust'].forEach(i => {replaceIO(i, 'thermal:diamond_dust')});
 
     /**************************** GEARS ****************************/
     ["#forge:gears/wooden", 'hammerlib:gears/wooden', 'enderio:wood_gear'].forEach(i => {replaceIO(i, 'enderio:wood_gear')});
@@ -111,4 +115,6 @@ ServerEvents.recipes( unify => {
     ['#forge:slag', 'immersiveengineering:slag', 'thermal:slag'].forEach(i => {replaceIO(i,'thermal:slag')});
     ['#forge:coal_coke', 'immersiveengineering:coal_coke', 'thermal:coal_coke'].forEach(i => {replaceIO(i,'thermal:coal_coke')});
     ['#forge:storage_blocks/coal_coke', 'immersiveengineering:coke', 'thermal:coal_coke_block'].forEach(i => {replaceIO(i,'thermal:coal_coke_block')});
+
+
 })

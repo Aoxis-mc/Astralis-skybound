@@ -1,0 +1,11 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1"
+	group: "2D2F17AED9D0CB7A"
+	id: "4A3FAEC83A353DF3"
+	order_index: 0
+	quest_links: [ ]
+	quests: [ ]
+	title: "Chapter 1"
+}
